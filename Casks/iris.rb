@@ -1,6 +1,6 @@
 cask "iris" do
-  version "0.1.13"
-  sha256 "b8212ad7ec3e53657445c0cff605839d5c9ea0d1ad014ae2912baabda9cc9d7c"
+  version "0.1.14"
+  sha256 "9dc65f57a6c41c3d1bbc42e87cedff4c08ac20f5c1a1f64c4a58a96826d699d6"
 
   url "https://github.com/igdrasil-app/homebrew-tap/releases/download/v#{version}/Iris-#{version}.tar.gz"
   name "Iris"

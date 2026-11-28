@@ -3,12 +3,12 @@
   <channel>
     <title>Iris</title>
     <item>
-      <title>0.1.13</title>
-      <pubDate>Sat, 28 Nov 2026 12:00:56 -0600</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+      <title>0.1.14</title>
+      <pubDate>Sat, 28 Nov 2026 14:42:47 -0600</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/igdrasil-app/homebrew-tap/releases/download/v0.1.13/Iris-0.1.13.tar.gz" sparkle:edSignature="ySmbdBWIxhXuKJSa0NG5Yy6mluzkVPCpxLT8Ll/dmunVG8N/A5/qecTzu60pWHDtvkVgF/NA8wATTo8PBx09BA==" length="3336184" type="application/octet-stream"/>
+      <enclosure url="https://github.com/igdrasil-app/homebrew-tap/releases/download/v0.1.14/Iris-0.1.14.tar.gz" sparkle:edSignature="WxghymdLY65CHpcCzYCOb6RjpgZ+RC3rHBW6sAAIztMzNzO3Mn1uIbtZriaJMdZX5+8ulMb6G5T5rRkTdqoXBg==" length="3336839" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
